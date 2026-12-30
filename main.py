@@ -1,0 +1,1 @@
+print("Sorry I kept rolling past you at Roscoe at 7:04, but I had nineteen standees and a sheet cake on the fare box, and one tap of the brake would have turned \"Happy Retirement, Dale\" into \"Happy Retiremen\".")
